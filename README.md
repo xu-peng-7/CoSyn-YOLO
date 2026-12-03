@@ -8,10 +8,10 @@
 [![Edge](https://img.shields.io/badge/Edge%20Hardware-Raspberry%20Pi%203B%20(%3C189%20MB)-0077B6)](#3-native-raspberry-pi-3b-end-to-end-results)
 [![Benchmark](https://img.shields.io/badge/Benchmark-TRUDI%204K%20(BMVC%202025)-5E548E)](https://github.com/egulsoylu/trudi)
 
-**Authors:** Jingwen Qu<sup>1,+</sup> and Peng Xu<sup>2,+,*</sup>  
+**Authors:** Jingwen Qu<sup>1</sup> and Peng Xu<sup>2,*</sup>  
 <sup>1</sup> School of Finance and Tourism, Chongqing Polytechnic University of Engineering, Chongqing, 402260, China  
 <sup>2</sup> Independent Researcher, Chongqing, China  
-<sup>+</sup> Equal contribution · <sup>*</sup> Corresponding author: `xupeng9702@gmail.com`
+<sup>*</sup> Corresponding author: `xupeng9702@gmail.com`
 
 > **Repository Status:** This manuscript is submitted to *Scientific Reports*. Upon acceptance, all PyTorch modules, YAML architectures, training and NCNN export scripts, dataset split manifests, quantized weights, and the native C++ Raspberry Pi 3B deployment engine will be released publicly in this repository (`https://github.com/xu-peng-7/CoSyn-YOLO`).
 
